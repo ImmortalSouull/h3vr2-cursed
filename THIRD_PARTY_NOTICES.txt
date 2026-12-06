@@ -1,0 +1,10 @@
+THIRD-PARTY NOTICES for Cursed for H3VR2
+============================================================
+
+LLVM libc++ / libc++abi (Android NDK r30) - https://github.com/llvm/llvm-project
+Apache License 2.0 with LLVM Exceptions. Statically linked into libcursed.so and libmain.so.
+
+Hot Dogs, Horseshoes & Hand Grenades 2 belongs to its owners. The Software contains no game files: the
+patcher changes only the player's own copy of the game, on the player's own PC.
+Venture, Python, Java and the Android SDK tools used during installation are not shipped with the Software
+and are installed by the player from their official sources under their own licenses.

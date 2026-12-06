@@ -1,0 +1,74 @@
+[size=5][b]Cursed for H3VR2[/b][/size]
+A single-player "cursed" mod in the spirit of CursedDLLs for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (Quest build, played on PC through [b]Venture[/b]).
+
+[color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here: the archive contains the mod, a mod loader and a patcher that is applied to your own copy of the game.[/color]
+
+[size=4][b]What it does[/b][/size]
+[list]
+[*]Any round in any gun, magazine, speedloader or stripper clip
+[*]Any magazine in any magazine well (seats fully at once)
+[*]Any stripper clip in any clip slot
+[*]Any attachment on any mount
+[*]Anything fits in a pocket
+[*]The item spawner's "fill with this round" works for any magazine, clip or gun
+[/list]
+Guns still work as designed: every gun keeps its own fire modes and rate of fire (no full auto added), and self-loaders cycle with foreign rounds exactly like with their native round. Every round keeps its own recoil.
+
+[b]Taking a foreign magazine out:[/b] hold the magazine and press [b]A/X on that hand[/b] — it comes out into your hand, in any gun, even if the magazine has no release button of its own (e.g. a pistol magazine in an AK).
+
+[size=4][b]Requirements[/b][/size]
+[list]
+[*]Your own purchased copy of H3VR2, game version [b]20261204F[/b], installed in [b]Venture[/b] on PC
+[*]Python 3.10+, Java JDK 17+, Android build-tools 35.0.0+ (to patch your own APK with the mod loader)
+[/list]
+[b]Venture only.[/b] A patched APK does not run on a real Quest. [b]Single player only.[/b]
+
+[size=4][b]Installation[/b][/size]
+Full step-by-step guide (English and Russian):
+[url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL_EN.md]INSTALL (English)[/url] | [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]Инструкция (Русский)[/url]
+
+Short version:
+[list=1]
+[*]Download [i]Cursed-1.0.0.zip[/i] from Files and unpack it, e.g. to [i]C:\Cursed[/i]. It contains [i]cursed.qmod[/i], the loader [i]libmain.so[/i] and the [i]patcher[/i] folder.
+[*]Install Python, JDK and Android build-tools.
+[*]Patch [b]your own[/b] game APK:
+[code]cd C:\Cursed\patcher
+python -m h3mp2 patch "<path to your com.rustltd.h3vr2.apk>" --loader ..\libmain.so -o h3vr2-modded.apk[/code]
+[*]Drag the patched APK into the game's [b]Mods[/b] tab in Venture.
+[*]Drag [i]cursed.qmod[/i] into the same Mods tab.
+[*]Start the game. The Venture log should contain: [i]Cursed: поставлено 26, не вышло 0, запасных смещений 0[/i]
+[/list]
+The patcher only swaps the game's [i]libmain.so[/i] for the mod loader and re-signs [b]your own[/b] APK with a key created on your PC; it does not touch the manifest, game code or license checks. Never share your patched APK.
+
+[size=4][b]Settings[/b][/size]
+[i]cursed.cfg[/i] is created on first start in the game's ModData folder. Every feature can be switched off ([i]1[/i] = on, [i]0[/i] = off). See the [url=https://github.com/ImmortalSouull/h3vr2-cursed#settings]settings table[/url].
+
+[size=4][b]Known limits[/b][/size]
+[list]
+[*]Saves with foreign rounds or magazines lose those items if loaded without the mod.
+[*]Loot still spawns with native rounds.
+[*]A removed foreign magazine does not go back into the same well for about a second.
+[*]Tied to game version 20261204F: after a game update a new mod build is needed.
+[/list]
+
+[size=4][b]How this mod was made[/b][/size]
+The mod was written with the AI assistant [b]Claude[/b] (Anthropic) under my direction. I set what the mod must do and how guns must behave, made every design decision, and tested every version in the headset myself. I checked every gun class, magazine, clip, speedloader and attachment, and sent logs and videos back after each test session. The AI wrote the code, analysed the game's code to find what to change, and fixed the problems I found in testing. Version 1.0.0 was released only after a full headset test passed with no errors. No AI-generated art, models, textures or audio are included; screenshots are from my own gameplay recordings.
+
+[size=4][b]License[/b][/size]
+© 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+
+[spoiler=Русский]
+Одиночный «проклятый» мод в духе CursedDLLs для [b]H3VR2[/b] (версия для Quest, игра на ПК через [b]Venture[/b]).
+
+[color=#9a948e]Мод сделан с помощью ИИ (Claude) под руководством автора и проверен автором. Он не связан с разработчиками игры. Файлы игры здесь не хранятся и не распространяются: архив содержит мод, загрузчик модов и патчер, который применяется к вашей собственной копии игры.[/color]
+
+Любой патрон в любое оружие, магазин, спидлоадер и обойму, любой магазин в любую шахту, любой обвес на любое крепление, всё в карман. Оружие стреляет как задумано: свои режимы огня и темп, самозарядное перезаряжается и с чужим патроном. Чужой магазин вынимается так: взять магазин рукой и нажать [b]A/X на этой руке[/b].
+
+[b]Нужно:[/b] своя H3VR2 версии [b]20261204F[/b] в Venture на ПК, Python 3.10+, Java JDK 17+, Android build-tools 35.0.0+. Только Venture, только одиночная игра.
+
+[b]Установка:[/b] [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]подробная инструкция[/url]. Коротко: распаковать [i]Cursed-1.0.0.zip[/i] → пропатчить свой APK командой выше → перетащить патченный APK и [i]cursed.qmod[/i] на вкладку Mods в Venture → запустить игру.
+
+[b]Как сделан мод.[/b] Мод написан с помощью ИИ-ассистента Claude (Anthropic) под моим руководством. Я определял, что должен уметь мод, принимал все решения и сам проверял каждую версию в шлеме. ИИ писал код, разбирал код игры и исправлял всё, что я находил при проверке. Сгенерированных ИИ картинок и звуков в моде нет.
+
+[b]Лицензия.[/b] © 2026 ImmortalSouull. Все права защищены — это [b]не open source[/b]. Мод публикуется только здесь, на Nexus Mods, и на [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. Можно играть, показывать мод в видео и стримах (указав название мода, автора ImmortalSouull и ссылку на страницу, откуда он скачан) и добавлять его в коллекции Nexus. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения, Discord: [b]immortal_souul[/b]. Полный текст: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url].
+[/spoiler]
