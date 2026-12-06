@@ -3,6 +3,8 @@ A single-player "cursed" mod in the spirit of CursedDLLs for [b]Hot Dogs, Horses
 
 [color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here: the archive contains the mod, a mod loader and a patcher that is applied to your own copy of the game.[/color]
 
+[b]Current version: 1.0.0[/b] — download [i]Cursed-1.0.0.zip[/i] from Files here or from [url=https://github.com/ImmortalSouull/h3vr2-cursed/releases]GitHub Releases[/url]. Notes for every version (what's new, fixes, known bugs) are in [url=https://github.com/ImmortalSouull/h3vr2-cursed/tree/main/docs/releases]docs/releases[/url].
+
 [size=4][b]What it does[/b][/size]
 [list]
 [*]Any round in any gun, magazine, speedloader or stripper clip
@@ -51,8 +53,8 @@ The patcher only swaps the game's [i]libmain.so[/i] for the mod loader and re-si
 [*]Tied to game version 20261204F: after a game update a new mod build is needed.
 [/list]
 
-[size=4][b]How this mod was made[/b][/size]
-The mod was written with the AI assistant [b]Claude[/b] (Anthropic) under my direction. I set what the mod must do and how guns must behave, made every design decision, and tested every version in the headset myself. I checked every gun class, magazine, clip, speedloader and attachment, and sent logs and videos back after each test session. The AI wrote the code, analysed the game's code to find what to change, and fixed the problems I found in testing. Version 1.0.0 was released only after a full headset test passed with no errors. No AI-generated art, models, textures or audio are included; screenshots are from my own gameplay recordings.
+[size=4][b]How this mod was made (how AI was used)[/b][/size]
+The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under my direction. I defined the goals and behaviour (any round, magazine, clip and attachment fits anything; guns keep their own fire modes and rate; self-loaders cycle with foreign rounds; no full auto), made all design decisions, and did all testing myself in the headset — every gun class, magazine, clip, speedloader and attachment, with logs and videos after each session. The AI wrote the C++ mod, analysed the game's code to find which checks to change, wrote the install guide, and fixed every problem I found during testing. Version 1.0.0 was released only after a full headset test passed with no errors. No AI-generated art, models, textures or audio are included; screenshots are from my own gameplay recordings.
 
 [size=4][b]License[/b][/size]
 © 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -62,13 +64,15 @@ The mod was written with the AI assistant [b]Claude[/b] (Anthropic) under my dir
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) под руководством автора и проверен автором. Он не связан с разработчиками игры. Файлы игры здесь не хранятся и не распространяются: архив содержит мод, загрузчик модов и патчер, который применяется к вашей собственной копии игры.[/color]
 
+[b]Текущая версия: 1.0.0[/b] — скачать [i]Cursed-1.0.0.zip[/i] в разделе Files здесь или на [url=https://github.com/ImmortalSouull/h3vr2-cursed/releases]GitHub Releases[/url]. Описания всех версий (что нового, исправления, известные баги) — в [url=https://github.com/ImmortalSouull/h3vr2-cursed/tree/main/docs/releases]docs/releases[/url].
+
 Любой патрон в любое оружие, магазин, спидлоадер и обойму, любой магазин в любую шахту, любой обвес на любое крепление, всё в карман. Оружие стреляет как задумано: свои режимы огня и темп, самозарядное перезаряжается и с чужим патроном. Чужой магазин вынимается так: взять магазин рукой и нажать [b]A/X на этой руке[/b].
 
 [b]Нужно:[/b] своя H3VR2 версии [b]20261204F[/b] в Venture на ПК, Python 3.10+, Java JDK 17+, Android build-tools 35.0.0+. Только Venture, только одиночная игра.
 
 [b]Установка:[/b] [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]подробная инструкция[/url]. Коротко: распаковать [i]Cursed-1.0.0.zip[/i] → пропатчить свой APK командой выше → перетащить патченный APK и [i]cursed.qmod[/i] на вкладку Mods в Venture → запустить игру.
 
-[b]Как сделан мод.[/b] Мод написан с помощью ИИ-ассистента Claude (Anthropic) под моим руководством. Я определял, что должен уметь мод, принимал все решения и сам проверял каждую версию в шлеме. ИИ писал код, разбирал код игры и исправлял всё, что я находил при проверке. Сгенерированных ИИ картинок и звуков в моде нет.
+[b]Как сделан мод (как использовался ИИ).[/b] Код мода написал ИИ-ассистент Claude (Anthropic) под моим руководством. Я определил цели и поведение (любой патрон, магазин, обойма и обвес подходят ко всему; оружие сохраняет свои режимы огня и темп; самозарядное перезаряжается и с чужим патроном; без автоогня), принимал все решения и сам проводил все проверки в шлеме — все классы оружия, магазины, обоймы, спидлоадеры и обвесы, с логами и видео после каждой проверки. ИИ написал мод на C++, разобрал код игры, чтобы найти, какие проверки менять, написал инструкцию по установке и исправил всё, что я находил при проверке. Версия 1.0.0 вышла только после полной проверки в шлеме без ошибок. Сгенерированных ИИ картинок, моделей, текстур и звуков в моде нет; скриншоты — из моих записей игры.
 
 [b]Лицензия.[/b] © 2026 ImmortalSouull. Все права защищены — это [b]не open source[/b]. Мод публикуется только здесь, на Nexus Mods, и на [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. Можно играть, показывать мод в видео и стримах (указав название мода, автора ImmortalSouull и ссылку на страницу, откуда он скачан) и добавлять его в коллекции Nexus. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения, Discord: [b]immortal_souul[/b]. Полный текст: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url].
 [/spoiler]
