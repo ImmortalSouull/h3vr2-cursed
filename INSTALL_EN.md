@@ -1,5 +1,8 @@
 # Installing Cursed for H3VR2 (Venture on PC)
 
+> **Cursed is in development right now — files are not distributed yet.** This guide is for version 1.0.0;
+> the next version installs through H3VR2 Mod Manager in one click, and this guide will be updated with it.
+
 *Русская версия: [INSTALL.md](INSTALL.md).*
 
 A step-by-step guide from scratch. It takes about 20 minutes once; after that the modded game starts

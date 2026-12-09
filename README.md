@@ -2,87 +2,92 @@
 
 *Русский: [README.ru.md](README.ru.md)*
 
-A single-player "cursed" mod in the spirit of CursedDLLs for **Hot Dogs, Horseshoes & Hand Grenades 2**
-(Quest build, played on PC through **Venture**).
+> **In development — files are not distributed yet.**
+> Cursed is being reworked for its next release (version 1.4, together with the
+> [H3MP2](https://github.com/ImmortalSouull/h3mp2) multiplayer mod and H3VR2 Mod Manager), so there is nothing to
+> download for now. This page shows what is coming. Press **Watch → Custom → Releases** (or **Star**) to be
+> notified when it comes out.
 
-> The mod was made with AI (Claude) under the author's direction and tested by the author. It is not
-> affiliated with the game's developers. No game files are stored or distributed here: a release contains
-> the mod, a mod loader and a patcher that is applied to your own copy of the game.
-
-**Current version: 1.0.0** — download `Cursed-1.0.0.zip` from [Releases](../../releases). Notes for every
-version are in [docs/releases](docs/releases).
-
-![AK with an M4 magazine](docs/images/shot1.jpg)
-
-## Features
-
-- Any round in any gun, magazine, speedloader or stripper clip.
-- Any magazine in any magazine well; it seats fully at once.
-- Any stripper clip in any clip slot, any attachment on any mount, anything in a pocket.
-- The item spawner's "fill with this round" works for any magazine, clip or gun.
-- Guns still work as designed: every gun keeps its own fire modes and rate of fire (no full auto added),
-  and self-loaders cycle with foreign rounds exactly like with their native round.
-- Every round keeps its own recoil.
-- **Taking a foreign magazine out:** hold the magazine and press **A/X on that hand** — it comes out into
-  your hand, in any gun, even if the magazine has no release button of its own.
+A "cursed" mod in the spirit of CursedDLLs for **Hot Dogs, Horseshoes & Hand Grenades 2** (Quest build, played
+on PC through **Venture**): any round, magazine, clip and attachment fits anything, and guns still work as
+designed.
 
 | | |
 |---|---|
-| Game version | 20261204F (the mod stays off on other versions) |
-| Platform | Venture on PC only (a patched APK does not run on a real Quest) |
-| Mode | single player only; do not enable together with the H3MP2 multiplayer mod |
+| ![AK with an M4 magazine](docs/images/shot1.jpg) | ![A foreign magazine in an AK](docs/images/shot2.jpg) |
+| ![Another foreign magazine in an AK](docs/images/shot3.jpg) | ![Foreign rounds and magazines](docs/images/shot4.jpg) |
 
-## Installation
+## What you get
 
-Full step-by-step guide: **[INSTALL_EN.md](INSTALL_EN.md)** · [Инструкция (RU)](INSTALL.md)
+### Rounds
+- Any round in any gun: in the chamber, into the bolt by hand and from clips, in magazines and speedloaders.
+  Each of these can be switched on or off by itself.
+- Self-loaders cycle with a foreign round exactly like with their native one: same bolt travel and rate of fire.
+- Every round keeps its own recoil (or, if you like, the gun's native recoil); rounds and cases longer than the
+  ejection port are still ejected.
+- The item spawner's "fill with this round" works for any magazine, clip or gun.
 
-1. Install Python 3.10+, Java JDK 17+ and Android build-tools 35.0.0+.
-2. Unpack `Cursed-1.0.0.zip` and patch **your own** game APK with the mod loader:
-   `cd patcher` → `python -m h3mp2 patch "<your com.rustltd.h3vr2.apk>" --loader ..\libmain.so -o h3vr2-modded.apk`
-3. Drag the patched APK into the game's **Mods** tab in Venture, then drag `cursed.qmod` there too.
-4. Start the game. The Venture log should contain `Cursed: поставлено 26, не вышло 0, запасных смещений 0`.
+### Magazines and clips
+- Any magazine in any magazine well. It seats fully at once, enters at the start for you to push in, or is
+  not pulled in at all: your choice.
+- **Taking a foreign magazine out:** press **A/X on the hand holding the gun**: it comes out into your hand,
+  even from a gun whose own release would not let it go.
+- Any stripper clip in any clip slot.
 
-The patcher only swaps the game's `libmain.so` for the mod loader and re-signs **your own** APK with a key
-created on your PC. It does not touch the manifest, game code or license checks. Never share your
-patched APK.
+### Attachments and pockets
+- Any attachment on any mount: rails, threads, special mounts.
+- **Attachments on top of each other** (optional): several sights in one spot, rail items without gaps, a second
+  suppressor on the same threads.
+- **Suppressor on suppressor** (optional): every suppressor and muzzle device gets threads at its front. Build a
+  barrel three metres long; the bullet leaves from the last device.
+- Items of any size fit in a pocket; optionally, anything at all does.
 
-## Settings
+### Firing (optional)
+- **Full auto:** hold the trigger and semi-automatic rifles, pistols and double-action revolvers fire a burst
+  (never on safe; guns with their own auto or burst mode are left alone). Off by default.
+- Rate of fire (120–1200 rounds a minute) and burst length (2–10 rounds) for full auto.
+- Recoil strength of every self-loader, 0–300 %, and a separate strength for foreign rounds.
 
-`cursed.cfg` is created on first start in
-`%LOCALAPPDATA%\Venture\data\users\<id>\com.rustltd.h3vr2\external\ModData\com.rustltd.h3vr2\`.
-Edit it with Notepad and restart the game; delete it to restore the defaults.
+### Settings, right in the game
+- **Every setting changes in a running game** within a second or two: no restarts.
+- Change them in **H3VR2 Mod Manager** (sections and search, five languages), in the settings menu on your
+  wrist in the headset (with H3MP2), or in `cursed.cfg` with Notepad.
 
-| Key | Default | What it does |
-|---|---|---|
-| `any_round` | 1 | any round: chamber, bolt, magazine, speedloader, clip |
-| `any_magazine` | 1 | any magazine in any well |
-| `magazine_snap` | 2 | foreign magazine: 2 — seats fully at once; 1 — enters at the start, push it in by hand; 0 — not pulled in |
-| `any_clip` | 1 | any stripper clip in any clip slot |
-| `any_mount` | 1 | any attachment on any mount |
-| `pocket_any_size` | 1 | items of any size fit in a pocket |
-| `pocket_anything` | 0 | anything at all fits in a pocket, even items the game keeps out of pockets |
-| `cycle_any_round` | 1 | a foreign round cycles a self-loader exactly like the native one (same bolt travel and rate) |
-| `foreign_recoil` | 1 | recoil of a foreign round: 1 — its own; 0 — like the gun's native round |
-| `eject_any_length` | 1 | rounds and cases longer than the ejection port are still ejected (otherwise the gun jams) |
-| `spawner_any_round` | 1 | the spawner's "fill with this round" works with any magazine, clip or gun |
-| `log_hits` | 20 | how many hits of each check are written to the log |
+![Cursed settings in H3VR2 Mod Manager](docs/images/manager_cursed_settings_en.jpg)
+
+### Works with H3MP2
+Cursed works on its own and together with the [H3MP2](https://github.com/ImmortalSouull/h3mp2) multiplayer
+mod. Each player's Cursed settings are their own.
+
+## What you will need
+
+| | |
+|---|---|
+| Game | H3VR2, version 20261204F (the mod stays off on other versions) |
+| Platform | Venture on a Windows PC (a patched APK does not run on a real Quest) |
+| Setup | H3VR2 Mod Manager adds the mod loader to **your own** copy of the game in one click |
+
+No game files are stored or distributed here. The mod loader only swaps the game's `libmain.so` in your own
+copy of the game and re-signs it with a key created on your PC; it does not touch the game's code or license
+checks.
+
+Installation guides (for when the files are out): [INSTALL_EN.md](INSTALL_EN.md) · [Инструкция (RU)](INSTALL.md)
 
 ## Known limits
 
 - Saves with foreign rounds or magazines lose those items if loaded without the mod.
 - Loot still spawns with native rounds.
-- A removed foreign magazine does not go back into the same well for about a second.
+- "Suppressor on suppressor" turned on mid-game gives threads only to suppressors that appear after that.
 - Tied to game version 20261204F: after a game update a new mod build is needed.
 
-## How this mod was made
+## How this mod is made
 
-The mod was written with the AI assistant **Claude** (Anthropic) under my direction. I set what the mod
-must do and how guns must behave, made every design decision, and tested every version in the headset
-myself. I checked every gun class, magazine, clip, speedloader and attachment, and sent logs and videos
-back after each test session. The AI wrote the code, analysed the game's code to find what to change, and
-fixed the problems I found in testing. Version 1.0.0 was released only after a full headset test passed
-with no errors. No AI-generated art, models, textures or audio are included; screenshots are from my own
-gameplay recordings.
+The mod is written with the AI assistant **Claude** (Anthropic) under my direction. I set what the mod must do
+and how guns must behave, make every design decision, and test the mod in the headset myself, sending logs and
+videos back after each test session. The AI writes the code, analyses the game's code to find what to change,
+and fixes the problems found in testing. Version 1.0.0 came out only after a full headset test passed with no
+errors; the next version goes through the same test. No AI-generated art, models, textures or audio are
+included; screenshots are from my own gameplay recordings. Cursed is not affiliated with the game's developers.
 
 ## License
 
