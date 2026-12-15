@@ -13,7 +13,7 @@ It takes 1–2 minutes. No command line, no Python, Java or Android tools (versi
 
 ## Option 1. Mod Manager with Cursed (easiest)
 
-1. Download `H3VR2-Mod-Manager-cursed-1.1.2.zip` from [Releases](../../releases) → **Assets** (or the main file on Nexus Mods).
+1. Download `H3VR2-Mod-Manager-cursed-1.1.3.zip` from [Releases](../../releases) → **Assets** (or the main file on Nexus Mods).
 2. Unpack it and run `H3VR2-Mod-Manager-cursed-Setup.exe`. Windows may say "unknown publisher": **More info → Run anyway**.
    It installs itself into `%LOCALAPPDATA%\Programs\H3VR2 Mod Manager` (no admin rights) and opens its window.
 3. Close Venture and press **Install**. The Mod Manager finds the game, adds the mod loader to your copy and installs Cursed.
