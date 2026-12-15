@@ -71,7 +71,7 @@ copia del juego (conserva el original); no toca el código del juego ni sus comp
 
 ## Instalación
 
-**Opción 1 — Mod Manager with Cursed (lo más fácil).** Descarga `H3VR2-Mod-Manager-cursed-1.1.0.zip`, descomprímelo,
+**Opción 1 — Mod Manager with Cursed (lo más fácil).** Descarga `H3VR2-Mod-Manager-cursed-1.1.1.zip`, descomprímelo,
 ejecuta el `Setup.exe` que hay dentro, cierra Venture y pulsa **Install**: pone el cargador de mods y Cursed en tu juego.
 Inicia H3VR2.
 
