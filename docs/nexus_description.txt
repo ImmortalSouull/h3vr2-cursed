@@ -1,78 +1,377 @@
-[size=5][b]Cursed for H3VR2[/b][/size]
-A single-player "cursed" mod in the spirit of CursedDLLs for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (Quest build, played on PC through [b]Venture[/b]).
+[size=5][b]H3VR2: Cursed[/b][/size]
+A "cursed" mod in the spirit of CursedDLLs for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build, played on PC through [b]Venture[/b]): any round, magazine, clip and attachment fits anything, and guns still work as designed.
 
-[color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here: the archive contains the mod, a mod loader and a patcher that is applied to your own copy of the game.[/color]
+[color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here.[/color]
 
-[b]Current version: 1.0.0[/b] — download [i]Cursed-1.0.0.zip[/i] from Files here or from [url=https://github.com/ImmortalSouull/h3vr2-cursed/releases]GitHub Releases[/url]. Notes for every version (what's new, fixes, known bugs) are in [url=https://github.com/ImmortalSouull/h3vr2-cursed/tree/main/docs/releases]docs/releases[/url].
+[b]Current version: 1.5.0[/b]. Two files: [b]Mod Manager with Cursed[/b] (one installer, easiest) or [b]Cursed - mod only (.qmod)[/b] for players who already have the [b]H3VR2 Mod Manager[/b]. Also on [url=https://github.com/ImmortalSouull/h3vr2-cursed/releases]GitHub Releases[/url]. Notes for every version: [url=https://github.com/ImmortalSouull/h3vr2-cursed/tree/main/docs/releases]docs/releases[/url].
 
-[size=4][b]What it does[/b][/size]
+[size=4][b]Rounds[/b][/size]
 [list]
-[*]Any round in any gun, magazine, speedloader or stripper clip
-[*]Any magazine in any magazine well (seats fully at once)
-[*]Any stripper clip in any clip slot
-[*]Any attachment on any mount
-[*]Anything fits in a pocket
+[*]Any round in any gun: in the chamber, into the bolt by hand and from clips, in magazines and speedloaders (each can be switched on or off by itself)
+[*]Self-loaders cycle with a foreign round exactly like with their native one: same bolt travel and rate of fire
+[*]Every round keeps its own recoil (or, if you like, the gun's native recoil); long cases are still ejected
 [*]The item spawner's "fill with this round" works for any magazine, clip or gun
 [/list]
-Guns still work as designed: every gun keeps its own fire modes and rate of fire (no full auto added), and self-loaders cycle with foreign rounds exactly like with their native round. Every round keeps its own recoil.
 
-[b]Taking a foreign magazine out:[/b] hold the magazine and press [b]A/X on that hand[/b] — it comes out into your hand, in any gun, even if the magazine has no release button of its own (e.g. a pistol magazine in an AK).
+[size=4][b]Magazines and clips[/b][/size]
+[list]
+[*]Any magazine in any magazine well: it seats fully at once, enters at the start for you to push in, or is not pulled in at all - your choice
+[*][b]Taking a foreign magazine out:[/b] press [b]A/X on the hand holding the gun[/b] - it comes out into your hand, even from a gun whose own release would not let it go
+[*]Any stripper clip in any clip slot
+[/list]
+
+[size=4][b]Attachments and pockets[/b][/size]
+[list]
+[*]Any attachment on any mount: rails, threads, special mounts
+[*][b]Attachments on top of each other[/b] (optional): several sights in one spot, rail items without gaps, a second suppressor on the same threads
+[*][b]Suppressor on suppressor[/b] (optional): every muzzle device gets threads at its front - build a barrel three metres long
+[*]Items of any size fit in a pocket; optionally, anything at all does
+[/list]
+
+[size=4][b]Firing (optional)[/b][/size]
+[list]
+[*][b]Full auto[/b] for semi-automatic rifles, pistols and double-action revolvers (never on safe; guns with their own auto or burst are left alone). Off by default
+[*]Rate of fire (120-1200 rounds a minute) and burst length (2-10 rounds) for full auto
+[*]Recoil strength of every self-loader, 0-300 %, and a separate strength for foreign rounds
+[/list]
+
+[size=4][b]Settings, right in the game[/b][/size]
+Every setting changes in a running game within a second or two, no restarts: in the [b]H3VR2 Mod Manager[/b] (sections and search, five languages) or in [i]cursed.cfg[/i] with Notepad. New settings from an update are added to your [i]cursed.cfg[/i] by themselves.
 
 [size=4][b]Requirements[/b][/size]
 [list]
-[*]Your own purchased copy of H3VR2, game version [b]20261204F[/b], installed in [b]Venture[/b] on PC
-[*]Python 3.10+, Java JDK 17+, Android build-tools 35.0.0+ (to patch your own APK with the mod loader)
+[*]Your own purchased copy of H3VR2, game version [b]20261210B[/b], in [b]Venture 0.3.0 (Alpha)[/b] on a Windows PC (on other game versions the mod stays off)
+[*][b]PC / Venture only[/b] - it does not run on a standalone Quest
+[*]For the mod-only file: the [b]H3VR2 Mod Manager[/b] (its own page here on Nexus and [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]on GitHub[/url])
+[*]Works together with our other mods ([url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]Hands of a Pro[/url])
 [/list]
-[b]Venture only.[/b] A patched APK does not run on a real Quest. [b]Single player only.[/b]
+Version 1.0.0 needed Python, Java and Android tools to patch the game; 1.5.0 does not - the Mod Manager does it in one click.
 
 [size=4][b]Installation[/b][/size]
-Full step-by-step guide (English and Russian):
-[url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL_EN.md]INSTALL (English)[/url] | [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]Инструкция (Русский)[/url]
-
-Short version:
 [list=1]
-[*]Download [i]Cursed-1.0.0.zip[/i] from Files and unpack it, e.g. to [i]C:\Cursed[/i]. It contains [i]cursed.qmod[/i], the loader [i]libmain.so[/i] and the [i]patcher[/i] folder.
-[*]Install Python, JDK and Android build-tools.
-[*]Patch [b]your own[/b] game APK:
-[code]cd C:\Cursed\patcher
-python -m h3mp2 patch "<path to your com.rustltd.h3vr2.apk>" --loader ..\libmain.so -o h3vr2-modded.apk[/code]
-[*]Drag the patched APK into the game's [b]Mods[/b] tab in Venture.
-[*]Drag [i]cursed.qmod[/i] into the same Mods tab.
-[*]Start the game. The Venture log should contain: [i]Cursed: поставлено 26, не вышло 0, запасных смещений 0[/i]
+[*][b]Mod Manager with Cursed:[/b] unpack the zip, run [i]H3VR2-Mod-Manager-cursed-Setup.exe[/i], close Venture and press [b]Install[/b] - it puts the mod loader and Cursed into your game (your original game file is kept). Start H3VR2.
+[*][b]Mod only:[/b] install the H3VR2 Mod Manager, then open [i]cursed.qmod[/i] with it (double-click or [b]Add mod[/b]).
 [/list]
-The patcher only swaps the game's [i]libmain.so[/i] for the mod loader and re-signs [b]your own[/b] APK with a key created on your PC; it does not touch the manifest, game code or license checks. Never share your patched APK.
-
-[size=4][b]Settings[/b][/size]
-[i]cursed.cfg[/i] is created on first start in the game's ModData folder. Every feature can be switched off ([i]1[/i] = on, [i]0[/i] = off). See the [url=https://github.com/ImmortalSouull/h3vr2-cursed#settings]settings table[/url].
+Step by step: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL_EN.md]INSTALL (English)[/url] | [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]Инструкция (Русский)[/url]
+The Mod Manager sends error reports (with its logs) to help fix bugs; you can turn this off on its Help page.
 
 [size=4][b]Known limits[/b][/size]
 [list]
-[*]Saves with foreign rounds or magazines lose those items if loaded without the mod.
-[*]Loot still spawns with native rounds.
-[*]A removed foreign magazine does not go back into the same well for about a second.
-[*]Tied to game version 20261204F: after a game update a new mod build is needed.
+[*]Saves with foreign rounds or magazines lose those items if loaded without the mod
+[*]Loot still spawns with native rounds
+[*]"Suppressor on suppressor" turned on mid-game gives threads only to muzzle devices that appear after that
+[*]Tied to game version 20261210B: after a game update a new build is needed (the Mod Manager tells you)
 [/list]
 
+[size=4][b]Bugs[/b][/size]
+Use the Bugs tab or the comments, or Discord [b]immortal_souul[/b]. Please attach the Venture log ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]).
+
 [size=4][b]How this mod was made (how AI was used)[/b][/size]
-The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under my direction. I defined the goals and behaviour (any round, magazine, clip and attachment fits anything; guns keep their own fire modes and rate; self-loaders cycle with foreign rounds; no full auto), made all design decisions, and did all testing myself in the headset — every gun class, magazine, clip, speedloader and attachment, with logs and videos after each session. The AI wrote the C++ mod, analysed the game's code to find which checks to change, wrote the install guide, and fixed every problem I found during testing. Version 1.0.0 was released only after a full headset test passed with no errors. No AI-generated art, models, textures or audio are included; screenshots are from my own gameplay recordings.
+The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under my direction. I set what the mod must do and how guns must behave (any round, magazine, clip and attachment fits anything; guns keep their own fire modes and rate; self-loaders cycle with foreign rounds), made every design decision, and tested the mod in the headset myself, with logs and videos after each session. The AI wrote the C++ mod, analysed the game's code to find what to change, and fixed the problems found in testing. Version 1.0.0 came out only after a full headset test passed with no errors; the settings added in 1.1-1.5 have had less headset testing, so please report anything odd. No AI-generated art, models, textures or audio are included; screenshots are from my own gameplay recordings.
 
 [size=4][b]License[/b][/size]
-© 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+© 2026 ImmortalSouull. All rights reserved - this mod is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission - Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 
 [spoiler=Русский]
-Одиночный «проклятый» мод в духе CursedDLLs для [b]H3VR2[/b] (версия для Quest, игра на ПК через [b]Venture[/b]).
+[size=5][b]H3VR2: Cursed[/b][/size]
+«Проклятый» мод в духе CursedDLLs для [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (сборка для Quest, игра на ПК через [b]Venture[/b]): любой патрон, магазин, обойма и обвес подходят куда угодно, а оружие при этом работает как задумано.
 
-[color=#9a948e]Мод сделан с помощью ИИ (Claude) под руководством автора и проверен автором. Он не связан с разработчиками игры. Файлы игры здесь не хранятся и не распространяются: архив содержит мод, загрузчик модов и патчер, который применяется к вашей собственной копии игры.[/color]
+[color=#9a948e]Мод сделан с помощью ИИ (Claude) под руководством автора и проверен автором. Мод не связан с разработчиками игры. Здесь не хранятся и не распространяются файлы игры.[/color]
 
-[b]Текущая версия: 1.0.0[/b] — скачать [i]Cursed-1.0.0.zip[/i] в разделе Files здесь или на [url=https://github.com/ImmortalSouull/h3vr2-cursed/releases]GitHub Releases[/url]. Описания всех версий (что нового, исправления, известные баги) — в [url=https://github.com/ImmortalSouull/h3vr2-cursed/tree/main/docs/releases]docs/releases[/url].
+[b]Текущая версия: 1.5.0[/b]. Два файла: [b]Mod Manager with Cursed[/b] (один установщик, проще всего) или [b]Cursed - mod only (.qmod)[/b] для тех, у кого уже есть [b]H3VR2 Mod Manager[/b]. Также на [url=https://github.com/ImmortalSouull/h3vr2-cursed/releases]GitHub Releases[/url]. Описание каждой версии: [url=https://github.com/ImmortalSouull/h3vr2-cursed/tree/main/docs/releases]docs/releases[/url].
 
-Любой патрон в любое оружие, магазин, спидлоадер и обойму, любой магазин в любую шахту, любой обвес на любое крепление, всё в карман. Оружие стреляет как задумано: свои режимы огня и темп, самозарядное перезаряжается и с чужим патроном. Чужой магазин вынимается так: взять магазин рукой и нажать [b]A/X на этой руке[/b].
+[size=4][b]Патроны[/b][/size]
+[list]
+[*]Любой патрон в любое оружие: в патронник, в затвор рукой и из обоймы, в магазины и спидлоадеры (каждое из этого включается и выключается отдельно)
+[*]Самозарядное оружие с чужим патроном работает ровно как с родным: тот же ход затвора и тот же темп огня
+[*]У каждого патрона своя отдача (или, если хотите, родная отдача оружия); длинные гильзы всё равно выбрасываются
+[*]«Заполнить этим патроном» в спавнере предметов работает с любым магазином, обоймой и оружием
+[/list]
 
-[b]Нужно:[/b] своя H3VR2 версии [b]20261204F[/b] в Venture на ПК, Python 3.10+, Java JDK 17+, Android build-tools 35.0.0+. Только Venture, только одиночная игра.
+[size=4][b]Магазины и обоймы[/b][/size]
+[list]
+[*]Любой магазин в любую шахту магазина: встаёт сразу до конца, входит только в начало (дальше дошлёте рукой) или вообще не втягивается - на ваш выбор
+[*][b]Как вынуть чужой магазин:[/b] нажмите [b]A/X на руке, которая держит оружие[/b] - магазин выйдет вам в руку, даже если родная защёлка оружия его бы не отпустила
+[*]Любая обойма в любой паз для обоймы
+[/list]
 
-[b]Установка:[/b] [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]подробная инструкция[/url]. Коротко: распаковать [i]Cursed-1.0.0.zip[/i] → пропатчить свой APK командой выше → перетащить патченный APK и [i]cursed.qmod[/i] на вкладку Mods в Venture → запустить игру.
+[size=4][b]Обвесы и карманы[/b][/size]
+[list]
+[*]Любой обвес на любое крепление: планки, резьба, особые крепления
+[*][b]Обвесы друг на друга[/b] (по желанию): несколько прицелов в одном месте, обвесы на планке без зазоров, второй глушитель на ту же резьбу
+[*][b]Глушитель на глушитель[/b] (по желанию): у каждого дульного устройства спереди появляется резьба - соберите ствол длиной в три метра
+[*]В карман влезает предмет любого размера; по желанию - вообще что угодно
+[/list]
 
-[b]Как сделан мод (как использовался ИИ).[/b] Код мода написал ИИ-ассистент Claude (Anthropic) под моим руководством. Я определил цели и поведение (любой патрон, магазин, обойма и обвес подходят ко всему; оружие сохраняет свои режимы огня и темп; самозарядное перезаряжается и с чужим патроном; без автоогня), принимал все решения и сам проводил все проверки в шлеме — все классы оружия, магазины, обоймы, спидлоадеры и обвесы, с логами и видео после каждой проверки. ИИ написал мод на C++, разобрал код игры, чтобы найти, какие проверки менять, написал инструкцию по установке и исправил всё, что я находил при проверке. Версия 1.0.0 вышла только после полной проверки в шлеме без ошибок. Сгенерированных ИИ картинок, моделей, текстур и звуков в моде нет; скриншоты — из моих записей игры.
+[size=4][b]Стрельба (по желанию)[/b][/size]
+[list]
+[*][b]Автоогонь[/b] для самозарядных винтовок, пистолетов и револьверов двойного действия (на предохранителе - никогда; оружие со своим автоматическим огнём или отсечкой не трогается). По умолчанию выключен
+[*]Темп огня (120-1200 выстрелов в минуту) и длина очереди (2-10 выстрелов) для автоогня
+[*]Сила отдачи любого самозарядного оружия, 0-300 %, и отдельная сила для чужих патронов
+[/list]
 
-[b]Лицензия.[/b] © 2026 ImmortalSouull. Все права защищены — это [b]не open source[/b]. Мод публикуется только здесь, на Nexus Mods, и на [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. Можно играть, показывать мод в видео и стримах (указав название мода, автора ImmortalSouull и ссылку на страницу, откуда он скачан) и добавлять его в коллекции Nexus. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения, Discord: [b]immortal_souul[/b]. Полный текст: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url].
+[size=4][b]Настройки прямо в игре[/b][/size]
+Любая настройка меняется в запущенной игре за секунду-две, без перезапусков: в [b]H3VR2 Mod Manager[/b] (разделы и поиск, пять языков) или в [i]cursed.cfg[/i] Блокнотом. Новые настройки из обновления сами добавляются в ваш [i]cursed.cfg[/i].
+
+[size=4][b]Что понадобится[/b][/size]
+[list]
+[*]Своя купленная копия H3VR2, версия игры [b]20261210B[/b], в [b]Venture 0.3.0 (Alpha)[/b] на ПК с Windows (на других версиях игры мод не включается)
+[*][b]Только ПК / Venture[/b] - на самом Quest мод не работает
+[*]Для файла «только мод»: [b]H3VR2 Mod Manager[/b] (у него своя страница здесь, на Nexus, и [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]на GitHub[/url])
+[*]Работает вместе с другими нашими модами ([url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]Hands of a Pro[/url])
+[/list]
+Версии 1.0.0 для патча игры были нужны Python, Java и инструменты Android; версии 1.5.0 - нет: Mod Manager делает всё в один клик.
+
+[size=4][b]Установка[/b][/size]
+[list=1]
+[*][b]Mod Manager with Cursed:[/b] распакуйте zip, запустите [i]H3VR2-Mod-Manager-cursed-Setup.exe[/i], закройте Venture и нажмите [b]Install[/b] (Установить) - загрузчик модов и Cursed встанут в вашу игру (оригинальный файл игры сохраняется). Запустите H3VR2.
+[*][b]Только мод:[/b] установите H3VR2 Mod Manager, затем откройте в нём [i]cursed.qmod[/i] (двойным щелчком или кнопкой [b]Add mod[/b] (Добавить мод)).
+[/list]
+Пошагово: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL_EN.md]INSTALL (English)[/url] | [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]Инструкция (Русский)[/url]
+Mod Manager отправляет отчёты об ошибках (со своими логами), чтобы помочь исправлять баги; это можно выключить на его странице Help (Помощь).
+
+[size=4][b]Ограничения[/b][/size]
+[list]
+[*]Сохранения с чужими патронами или магазинами теряют эти предметы, если загрузить их без мода
+[*]Добыча по-прежнему появляется с родными патронами
+[*]«Глушитель на глушитель», включённый посреди игры, даёт резьбу только тем дульным устройствам, что появятся после этого
+[*]Мод привязан к версии игры 20261210B: после обновления игры нужна новая сборка (Mod Manager об этом скажет)
+[/list]
+
+[size=4][b]Баги[/b][/size]
+Пишите во вкладку Bugs или в комментарии, или в Discord [b]immortal_souul[/b]. Пожалуйста, приложите лог Venture ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]).
+
+[size=4][b]Как сделан этот мод (как использовался ИИ)[/b][/size]
+Код мода написан ИИ-ассистентом [b]Claude[/b] (Anthropic) под моим руководством. Я задал, что мод должен делать и как должно вести себя оружие (любой патрон, магазин, обойма и обвес подходят куда угодно; оружие сохраняет свои режимы и темп огня; самозарядное оружие работает с чужими патронами), принял все решения по дизайну и сам проверял мод в шлеме, с логами и видео после каждой сессии. ИИ написал мод на C++, разобрал код игры, чтобы найти, что изменить, и исправил проблемы, найденные в тестах. Версия 1.0.0 вышла только после полной проверки в шлеме без единой ошибки; настройки, добавленные в 1.1-1.5, проверены в шлеме меньше, так что сообщайте обо всём странном. Сгенерированных ИИ рисунков, моделей, текстур и звуков в моде нет; скриншоты - из моих собственных записей игры.
+
+[size=4][b]Лицензия[/b][/size]
+© 2026 ImmortalSouull. Все права защищены - этот мод [b]не open source[/b]. Он публикуется только здесь, на Nexus Mods, и на [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. Можно играть в него, показывать его в видео и на стримах (указав название мода, автора ImmortalSouull и страницу, откуда вы его скачали, со ссылкой) и добавлять его в коллекции Nexus (Nexus Collections). Перезаливы, изменённые версии, переводы и использование кода - только с моего разрешения, Discord: [b]immortal_souul[/b]. Полные условия: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url]; сторонние компоненты: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Polski]
+[size=5][b]H3VR2: Cursed[/b][/size]
+„Przeklęty” mod w duchu CursedDLLs do [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Quest, granie na PC przez [b]Venture[/b]): każdy nabój, magazynek, łódka i dodatek pasuje do wszystkiego, a broń nadal działa tak, jak powinna.
+
+[color=#9a948e]Mod powstał z pomocą AI (Claude) pod kierunkiem autora i został przez autora przetestowany. Nie jest powiązany z twórcami gry. Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry.[/color]
+
+[b]Aktualna wersja: 1.5.0[/b]. Dwa pliki: [b]Mod Manager with Cursed[/b] (jeden instalator, najprościej) albo [b]Cursed - mod only (.qmod)[/b] dla graczy, którzy mają już [b]H3VR2 Mod Manager[/b]. Także na [url=https://github.com/ImmortalSouull/h3vr2-cursed/releases]GitHub Releases[/url]. Opis każdej wersji: [url=https://github.com/ImmortalSouull/h3vr2-cursed/tree/main/docs/releases]docs/releases[/url].
+
+[size=4][b]Naboje[/b][/size]
+[list]
+[*]Każdy nabój w każdej broni: w komorze nabojowej, do zamka ręcznie i z łódki, w magazynkach i speedloaderach (każdą z tych opcji można włączyć lub wyłączyć osobno)
+[*]Broń samopowtarzalna z obcym nabojem działa dokładnie tak jak z własnym: ten sam ruch zamka i ta sama szybkostrzelność
+[*]Każdy nabój zachowuje własny odrzut (albo, jeśli wolisz, natywny odrzut broni); długie łuski i tak są wyrzucane
+[*]„Napełnij tym nabojem” w spawnerze przedmiotów działa z każdym magazynkiem, łódką i bronią
+[/list]
+
+[size=4][b]Magazynki i łódki[/b][/size]
+[list]
+[*]Każdy magazynek w każdym gnieździe magazynka: wchodzi od razu do końca, wchodzi tylko na początek (resztę dopychasz ręką) albo w ogóle nie jest wciągany - do wyboru
+[*][b]Wyjmowanie obcego magazynka:[/b] naciśnij [b]A/X na ręce, która trzyma broń[/b] - magazynek wyjdzie ci do ręki, nawet z broni, której własny zatrzask by go nie puścił
+[*]Każda łódka w każdym gnieździe na łódkę
+[/list]
+
+[size=4][b]Dodatki i kieszenie[/b][/size]
+[list]
+[*]Każdy dodatek na każdym mocowaniu: szyny, gwinty, mocowania specjalne
+[*][b]Dodatki jeden na drugim[/b] (opcjonalnie): kilka celowników w jednym miejscu, dodatki na szynie bez przerw, drugi tłumik na tym samym gwincie
+[*][b]Tłumik na tłumiku[/b] (opcjonalnie): każde urządzenie wylotowe dostaje gwint z przodu - zbuduj lufę długą na trzy metry
+[*]Przedmioty dowolnego rozmiaru mieszczą się w kieszeni; opcjonalnie - w ogóle wszystko
+[/list]
+
+[size=4][b]Strzelanie (opcjonalnie)[/b][/size]
+[list]
+[*][b]Ogień ciągły[/b] dla karabinów samopowtarzalnych, pistoletów i rewolwerów z podwójnym działaniem (nigdy na bezpieczniku; broń z własnym trybem auto lub seriami zostaje bez zmian). Domyślnie wyłączony
+[*]Szybkostrzelność (120-1200 strzałów na minutę) i długość serii (2-10 strzałów) dla ognia ciągłego
+[*]Siła odrzutu każdej broni samopowtarzalnej, 0-300 %, i osobna siła dla obcych naboi
+[/list]
+
+[size=4][b]Ustawienia prosto w grze[/b][/size]
+Każde ustawienie zmienia się w uruchomionej grze w sekundę lub dwie, bez restartów: w [b]H3VR2 Mod Manager[/b] (sekcje i wyszukiwarka, pięć języków) albo w [i]cursed.cfg[/i] w Notatniku. Nowe ustawienia z aktualizacji same dopisują się do twojego [i]cursed.cfg[/i].
+
+[size=4][b]Wymagania[/b][/size]
+[list]
+[*]Własna, kupiona kopia H3VR2, wersja gry [b]20261210B[/b], w [b]Venture 0.3.0 (Alpha)[/b] na PC z Windows (na innych wersjach gry mod się nie włącza)
+[*][b]Tylko PC / Venture[/b] - nie działa na samym Queście
+[*]Dla pliku z samym modem: [b]H3VR2 Mod Manager[/b] (ma własną stronę tutaj na Nexusie i [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]na GitHubie[/url])
+[*]Działa razem z naszymi innymi modami ([url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]Hands of a Pro[/url])
+[/list]
+Wersja 1.0.0 wymagała Pythona, Javy i narzędzi Androida do spatchowania gry; 1.5.0 już nie - Mod Manager robi to jednym kliknięciem.
+
+[size=4][b]Instalacja[/b][/size]
+[list=1]
+[*][b]Mod Manager with Cursed:[/b] rozpakuj zip, uruchom [i]H3VR2-Mod-Manager-cursed-Setup.exe[/i], zamknij Venture i naciśnij [b]Install[/b] - loader modów i Cursed trafią do twojej gry (oryginalny plik gry zostaje zachowany). Uruchom H3VR2.
+[*][b]Sam mod:[/b] zainstaluj H3VR2 Mod Manager, a potem otwórz w nim [i]cursed.qmod[/i] (dwuklik albo [b]Add mod[/b]).
+[/list]
+Krok po kroku: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL_EN.md]INSTALL (English)[/url] | [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]Инструкция (Русский)[/url]
+Mod Manager wysyła raporty błędów (ze swoimi logami), żeby pomóc w naprawianiu bugów; możesz to wyłączyć na jego stronie Help.
+
+[size=4][b]Znane ograniczenia[/b][/size]
+[list]
+[*]Zapisy z obcymi nabojami lub magazynkami tracą te przedmioty, jeśli wczytasz je bez moda
+[*]Łup nadal pojawia się z natywnymi nabojami
+[*]„Tłumik na tłumiku” włączony w trakcie gry daje gwint tylko urządzeniom wylotowym, które pojawią się później
+[*]Powiązany z wersją gry 20261210B: po aktualizacji gry potrzebna jest nowa wersja (Mod Manager cię o tym poinformuje)
+[/list]
+
+[size=4][b]Błędy[/b][/size]
+Zgłaszaj je w zakładce Bugs, w komentarzach albo na Discordzie [b]immortal_souul[/b]. Dołącz proszę log Venture ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]).
+
+[size=4][b]Jak powstał ten mod (jak użyto AI)[/b][/size]
+Kod moda napisał asystent AI [b]Claude[/b] (Anthropic) pod moim kierunkiem. Ja ustaliłem, co mod ma robić i jak ma się zachowywać broń (każdy nabój, magazynek, łódka i dodatek pasuje do wszystkiego; broń zachowuje własne tryby ognia i szybkostrzelność; broń samopowtarzalna działa z obcymi nabojami), podjąłem wszystkie decyzje projektowe i sam testowałem mod w goglach, z logami i nagraniami po każdej sesji. AI napisało mod w C++, przeanalizowało kod gry, żeby znaleźć, co zmienić, i naprawiło problemy wykryte w testach. Wersja 1.0.0 wyszła dopiero po pełnym teście w goglach bez żadnych błędów; ustawienia dodane w wersjach 1.1-1.5 były testowane w goglach mniej, więc zgłaszaj wszystko, co wygląda dziwnie. Mod nie zawiera grafik, modeli, tekstur ani dźwięków wygenerowanych przez AI; zrzuty ekranu pochodzą z moich własnych nagrań z gry.
+
+[size=4][b]Licencja[/b][/size]
+© 2026 ImmortalSouull. Wszelkie prawa zastrzeżone - ten mod [b]nie jest open source[/b]. Jest publikowany tylko tutaj na Nexus Mods i na [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHubie[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, jego autora ImmortalSouull i stronę, z której go pobrałeś, z linkiem) oraz dodawać go do Nexus Collections. Ponowne wrzucanie, zmienione wersje, tłumaczenia i ponowne użycie kodu wymagają mojej zgody - Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url]; elementy stron trzecich: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Deutsch]
+[size=5][b]H3VR2: Cursed[/b][/size]
+Ein „verfluchter“ Mod im Geist von CursedDLLs für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Version, auf dem PC über [b]Venture[/b] gespielt): Jede Patrone, jedes Magazin, jeder Ladestreifen und jedes Anbauteil passt überall, und die Waffen funktionieren trotzdem wie vorgesehen.
+
+[color=#9a948e]Der Mod wurde mit KI (Claude) unter der Leitung des Autors erstellt und vom Autor getestet. Er steht in keiner Verbindung zu den Entwicklern des Spiels. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
+
+[b]Aktuelle Version: 1.5.0[/b]. Zwei Dateien: [b]Mod Manager with Cursed[/b] (ein Installer, am einfachsten) oder [b]Cursed - mod only (.qmod)[/b] für alle, die den [b]H3VR2 Mod Manager[/b] schon haben. Auch auf [url=https://github.com/ImmortalSouull/h3vr2-cursed/releases]GitHub Releases[/url]. Notizen zu jeder Version: [url=https://github.com/ImmortalSouull/h3vr2-cursed/tree/main/docs/releases]docs/releases[/url].
+
+[size=4][b]Patronen[/b][/size]
+[list]
+[*]Jede Patrone in jeder Waffe: im Patronenlager, von Hand in den Verschluss und per Ladestreifen, in Magazinen und Schnellladern (jede Option lässt sich einzeln ein- und ausschalten)
+[*]Selbstlader repetieren mit einer fremden Patrone genau wie mit der eigenen: gleicher Verschlussweg, gleiche Kadenz
+[*]Jede Patrone behält ihren eigenen Rückstoß (oder, wenn du willst, den Rückstoß der Waffe); lange Hülsen werden trotzdem ausgeworfen
+[*]„Mit dieser Patrone füllen“ im Item-Spawner funktioniert mit jedem Magazin, jedem Ladestreifen und jeder Waffe
+[/list]
+
+[size=4][b]Magazine und Ladestreifen[/b][/size]
+[list]
+[*]Jedes Magazin in jedem Magazinschacht: Es rastet sofort ganz ein, steckt nur vorne drin (den Rest schiebst du von Hand nach) oder wird gar nicht eingezogen - deine Wahl
+[*][b]Fremdes Magazin herausnehmen:[/b] Drück [b]A/X an der Hand, die die Waffe hält[/b] - das Magazin kommt dir in die Hand, selbst bei einer Waffe, deren eigener Magazinhalter es nicht freigeben würde
+[*]Jeder Ladestreifen in jeder Ladestreifenführung
+[/list]
+
+[size=4][b]Anbauteile und Taschen[/b][/size]
+[list]
+[*]Jedes Anbauteil an jeder Aufnahme: Schienen, Gewinde, Sonderaufnahmen
+[*][b]Anbauteile übereinander[/b] (optional): mehrere Visiere an einer Stelle, Schienenteile ohne Lücken, ein zweiter Schalldämpfer auf demselben Gewinde
+[*][b]Schalldämpfer auf Schalldämpfer[/b] (optional): Jeder Mündungsaufsatz bekommt vorne ein Gewinde - bau dir einen drei Meter langen Lauf
+[*]Gegenstände jeder Größe passen in eine Tasche; optional sogar wirklich alles
+[/list]
+
+[size=4][b]Schießen (optional)[/b][/size]
+[list]
+[*][b]Dauerfeuer[/b] für halbautomatische Gewehre, Pistolen und Double-Action-Revolver (nie bei gesicherter Waffe; Waffen mit eigenem Auto- oder Feuerstoßmodus bleiben unverändert). Standardmäßig aus
+[*]Kadenz (120-1200 Schuss pro Minute) und Salvenlänge (2-10 Schuss) für Dauerfeuer
+[*]Rückstoßstärke jedes Selbstladers, 0-300 %, und eine eigene Stärke für fremde Patronen
+[/list]
+
+[size=4][b]Einstellungen direkt im Spiel[/b][/size]
+Jede Einstellung ändert sich im laufenden Spiel innerhalb von ein, zwei Sekunden, ohne Neustart: im [b]H3VR2 Mod Manager[/b] (Abschnitte und Suche, fünf Sprachen) oder in [i]cursed.cfg[/i] mit dem Editor. Neue Einstellungen aus einem Update landen von selbst in deiner [i]cursed.cfg[/i].
+
+[size=4][b]Voraussetzungen[/b][/size]
+[list]
+[*]Deine eigene, gekaufte Kopie von H3VR2, Spielversion [b]20261210B[/b], in [b]Venture 0.3.0 (Alpha)[/b] auf einem Windows-PC (auf anderen Spielversionen bleibt der Mod aus)
+[*][b]Nur PC / Venture[/b] - auf einer Quest ohne PC läuft er nicht
+[*]Für die Datei „nur der Mod“: der [b]H3VR2 Mod Manager[/b] (mit eigener Seite hier auf Nexus und [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]auf GitHub[/url])
+[*]Funktioniert zusammen mit unseren anderen Mods ([url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]Hands of a Pro[/url])
+[/list]
+Version 1.0.0 brauchte Python, Java und Android-Tools, um das Spiel zu patchen; 1.5.0 nicht mehr - der Mod Manager erledigt das mit einem Klick.
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*][b]Mod Manager with Cursed:[/b] Entpacke das Zip, starte [i]H3VR2-Mod-Manager-cursed-Setup.exe[/i], schließ Venture und drück [b]Install[/b] - der Mod-Loader und Cursed kommen in dein Spiel (die Original-Spieldatei bleibt erhalten). Starte H3VR2.
+[*][b]Nur der Mod:[/b] Installiere den H3VR2 Mod Manager und öffne [i]cursed.qmod[/i] damit (Doppelklick oder [b]Add mod[/b]).
+[/list]
+Schritt für Schritt: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL_EN.md]INSTALL (English)[/url] | [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]Инструкция (Русский)[/url]
+Der Mod Manager sendet Fehlerberichte (mit seinen Logs), damit Bugs behoben werden können; du kannst das auf seiner Help-Seite ausschalten.
+
+[size=4][b]Bekannte Einschränkungen[/b][/size]
+[list]
+[*]Spielstände mit fremden Patronen oder Magazinen verlieren diese Gegenstände, wenn sie ohne den Mod geladen werden
+[*]Loot erscheint weiterhin mit den Originalpatronen
+[*]„Schalldämpfer auf Schalldämpfer“, mitten im Spiel eingeschaltet, gibt nur den Mündungsaufsätzen ein Gewinde, die danach erscheinen
+[*]An die Spielversion 20261210B gebunden: Nach einem Spielupdate braucht es einen neuen Build (der Mod Manager sagt dir Bescheid)
+[/list]
+
+[size=4][b]Bugs[/b][/size]
+Nutze den Bugs-Tab oder die Kommentare, oder Discord [b]immortal_souul[/b]. Häng bitte das Venture-Log an ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]).
+
+[size=4][b]Wie dieser Mod entstanden ist (wie KI eingesetzt wurde)[/b][/size]
+Der Code des Mods wurde vom KI-Assistenten [b]Claude[/b] (Anthropic) unter meiner Leitung geschrieben. Ich habe festgelegt, was der Mod tun muss und wie sich die Waffen verhalten müssen (jede Patrone, jedes Magazin, jeder Ladestreifen und jedes Anbauteil passt überall; Waffen behalten ihre eigenen Feuermodi und ihre Kadenz; Selbstlader repetieren mit fremden Patronen), jede Designentscheidung getroffen und den Mod selbst im Headset getestet, mit Logs und Videos nach jeder Session. Die KI hat den C++-Mod geschrieben, den Code des Spiels analysiert, um herauszufinden, was geändert werden muss, und die beim Testen gefundenen Probleme behoben. Version 1.0.0 erschien erst, nachdem ein vollständiger Headset-Test ohne Fehler bestanden war; die in 1.1-1.5 hinzugekommenen Einstellungen wurden weniger im Headset getestet, also melde bitte alles, was komisch wirkt. Es sind keine KI-generierten Grafiken, Modelle, Texturen oder Sounds enthalten; die Screenshots stammen aus meinen eigenen Spielaufnahmen.
+
+[size=4][b]Lizenz[/b][/size]
+© 2026 ImmortalSouull. Alle Rechte vorbehalten - dieser Mod ist [b]nicht Open Source[/b]. Er wird nur hier auf Nexus Mods und auf [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url] veröffentlicht. Du darfst ihn spielen, in Videos und Streams zeigen (nenne den Mod, seinen Autor ImmortalSouull und die Seite, von der du ihn heruntergeladen hast, mit Link) und zu Nexus Collections hinzufügen. Re-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis - Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url]; Teile von Drittanbietern: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Español]
+[size=5][b]H3VR2: Cursed[/b][/size]
+Un mod "maldito" al estilo de CursedDLLs para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versión de Quest, jugada en PC a través de [b]Venture[/b]): cualquier cartucho, cargador, peine y accesorio encaja en cualquier sitio, y las armas siguen funcionando como deben.
+
+[color=#9a948e]El mod se hizo con IA (Claude) bajo la dirección del autor y lo probó el autor. No está afiliado a los desarrolladores del juego. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
+
+[b]Versión actual: 1.5.0[/b]. Dos archivos: [b]Mod Manager with Cursed[/b] (un solo instalador, lo más fácil) o [b]Cursed - mod only (.qmod)[/b] para quien ya tenga [b]H3VR2 Mod Manager[/b]. También en [url=https://github.com/ImmortalSouull/h3vr2-cursed/releases]GitHub Releases[/url]. Notas de cada versión: [url=https://github.com/ImmortalSouull/h3vr2-cursed/tree/main/docs/releases]docs/releases[/url].
+
+[size=4][b]Cartuchos[/b][/size]
+[list]
+[*]Cualquier cartucho en cualquier arma: en la recámara, en el cerrojo a mano y desde peines, en cargadores y cargadores rápidos (cada opción se activa o desactiva por separado)
+[*]Las armas semiautomáticas ciclan con un cartucho ajeno exactamente igual que con el suyo: mismo recorrido del cerrojo y misma cadencia
+[*]Cada cartucho conserva su propio retroceso (o, si lo prefieres, el retroceso original del arma); las vainas largas se siguen expulsando
+[*]"Llenar con este cartucho" del generador de objetos funciona con cualquier cargador, peine o arma
+[/list]
+
+[size=4][b]Cargadores y peines[/b][/size]
+[list]
+[*]Cualquier cargador en cualquier brocal: entra hasta el fondo de golpe, entra solo al principio para que lo empujes tú, o no se mete en absoluto - tú eliges
+[*][b]Sacar un cargador ajeno:[/b] pulsa [b]A/X en la mano que sujeta el arma[/b] - el cargador sale a tu mano, incluso de un arma cuyo propio retén no lo soltaría
+[*]Cualquier peine en cualquier guía de peine
+[/list]
+
+[size=4][b]Accesorios y bolsillos[/b][/size]
+[list]
+[*]Cualquier accesorio en cualquier montura: rieles, roscas, monturas especiales
+[*][b]Accesorios uno encima de otro[/b] (opcional): varias miras en el mismo sitio, accesorios en el riel sin huecos, un segundo silenciador en la misma rosca
+[*][b]Silenciador sobre silenciador[/b] (opcional): cada bocacha recibe una rosca en su parte delantera - monta un cañón de tres metros
+[*]Objetos de cualquier tamaño caben en un bolsillo; opcionalmente, cabe absolutamente todo
+[/list]
+
+[size=4][b]Disparo (opcional)[/b][/size]
+[list]
+[*][b]Fuego automático[/b] para fusiles semiautomáticos, pistolas y revólveres de doble acción (nunca con el seguro puesto; las armas con su propio modo automático o de ráfaga no se tocan). Desactivado por defecto
+[*]Cadencia (120-1200 disparos por minuto) y longitud de ráfaga (2-10 disparos) para el fuego automático
+[*]Fuerza del retroceso de cada arma semiautomática, 0-300 %, y una fuerza aparte para los cartuchos ajenos
+[/list]
+
+[size=4][b]Ajustes, dentro del juego[/b][/size]
+Cada ajuste cambia con el juego en marcha en un segundo o dos, sin reiniciar: en [b]H3VR2 Mod Manager[/b] (secciones y búsqueda, cinco idiomas) o en [i]cursed.cfg[/i] con el Bloc de notas. Los ajustes nuevos de una actualización se añaden solos a tu [i]cursed.cfg[/i].
+
+[size=4][b]Requisitos[/b][/size]
+[list]
+[*]Tu propia copia comprada de H3VR2, versión del juego [b]20261210B[/b], en [b]Venture 0.3.0 (Alpha)[/b] en un PC con Windows (en otras versiones del juego el mod se queda desactivado)
+[*][b]Solo PC / Venture[/b] - no funciona en una Quest sin PC
+[*]Para el archivo de solo el mod: [b]H3VR2 Mod Manager[/b] (tiene su propia página aquí en Nexus y [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]en GitHub[/url])
+[*]Funciona junto con nuestros otros mods ([url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]Hands of a Pro[/url])
+[/list]
+La versión 1.0.0 necesitaba Python, Java y herramientas de Android para parchear el juego; la 1.5.0 no - el Mod Manager lo hace en un clic.
+
+[size=4][b]Instalación[/b][/size]
+[list=1]
+[*][b]Mod Manager with Cursed:[/b] descomprime el zip, ejecuta [i]H3VR2-Mod-Manager-cursed-Setup.exe[/i], cierra Venture y pulsa [b]Install[/b] - pone el cargador de mods y Cursed en tu juego (se conserva el archivo original del juego). Inicia H3VR2.
+[*][b]Solo el mod:[/b] instala H3VR2 Mod Manager y abre [i]cursed.qmod[/i] con él (doble clic o [b]Add mod[/b]).
+[/list]
+Paso a paso: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL_EN.md]INSTALL (English)[/url] | [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/INSTALL.md]Инструкция (Русский)[/url]
+El Mod Manager envía informes de errores (con sus logs) para ayudar a corregir fallos; puedes desactivarlo en su página Help.
+
+[size=4][b]Limitaciones conocidas[/b][/size]
+[list]
+[*]Las partidas guardadas con cartuchos o cargadores ajenos pierden esos objetos si se cargan sin el mod
+[*]El botín sigue apareciendo con los cartuchos originales
+[*]"Silenciador sobre silenciador" activado en mitad de la partida solo da rosca a las bocachas que aparezcan después
+[*]Ligado a la versión del juego 20261210B: tras una actualización del juego hace falta una nueva versión (el Mod Manager te avisa)
+[/list]
+
+[size=4][b]Errores[/b][/size]
+Usa la pestaña Bugs o los comentarios, o Discord [b]immortal_souul[/b]. Adjunta, por favor, el log de Venture ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]).
+
+[size=4][b]Cómo se hizo este mod (cómo se usó la IA)[/b][/size]
+El código del mod lo escribió el asistente de IA [b]Claude[/b] (Anthropic) bajo mi dirección. Yo decidí qué debía hacer el mod y cómo debían comportarse las armas (cualquier cartucho, cargador, peine y accesorio encaja en cualquier sitio; las armas conservan sus propios modos de fuego y cadencia; las semiautomáticas ciclan con cartuchos ajenos), tomé todas las decisiones de diseño y probé el mod yo mismo con el visor, con logs y vídeos después de cada sesión. La IA escribió el mod en C++, analizó el código del juego para encontrar qué cambiar y corrigió los problemas encontrados en las pruebas. La versión 1.0.0 salió solo después de pasar una prueba completa con el visor sin ningún error; los ajustes añadidos en 1.1-1.5 se han probado menos con el visor, así que avisa de cualquier cosa rara. No se incluyen imágenes, modelos, texturas ni audio generados por IA; las capturas son de mis propias grabaciones jugando.
+
+[size=4][b]Licencia[/b][/size]
+© 2026 ImmortalSouull. Todos los derechos reservados - este mod [b]no es de código abierto[/b]. Solo se publica aquí en Nexus Mods y en [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indicando el nombre del mod, su autor ImmortalSouull y la página de la que lo descargaste, con un enlace) y añadirlo a Nexus Collections. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso - Discord: [b]immortal_souul[/b]. Términos completos: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url]; componentes de terceros: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 [/spoiler]
