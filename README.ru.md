@@ -69,7 +69,7 @@ Cursed работает и сам по себе, и вместе с [H3VR2: Hand
 
 ## Установка
 
-**Вариант 1 — Mod Manager with Cursed (проще всего).** Скачайте `H3VR2-Mod-Manager-cursed-1.1.1.zip`, распакуйте,
+**Вариант 1 — Mod Manager with Cursed (проще всего).** Скачайте `H3VR2-Mod-Manager-cursed-1.1.2.zip`, распакуйте,
 запустите `Setup.exe` внутри, закройте Venture и нажмите **Install** (Установить): загрузчик модов и Cursed встанут
 в вашу игру. Запустите H3VR2.
 
