@@ -1,4 +1,4 @@
-[size=5][b]H3VR2: Cursed[/b][/size]
+[size=5][b]Cursed[/b][/size]
 A "cursed" mod in the spirit of CursedDLLs for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build, played on PC through [b]Venture[/b]): any round, magazine, clip and attachment fits anything, and guns still work as designed.
 
 [color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here.[/color]
@@ -73,7 +73,7 @@ The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under m
 © 2026 ImmortalSouull. All rights reserved - this mod is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3vr2-cursed]GitHub[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission - Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3vr2-cursed/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 
 [spoiler=Русский]
-[size=5][b]H3VR2: Cursed[/b][/size]
+[size=5][b]Cursed[/b][/size]
 «Проклятый» мод в духе CursedDLLs для [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (сборка для Quest, игра на ПК через [b]Venture[/b]): любой патрон, магазин, обойма и обвес подходят куда угодно, а оружие при этом работает как задумано.
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) под руководством автора и проверен автором. Мод не связан с разработчиками игры. Здесь не хранятся и не распространяются файлы игры.[/color]
@@ -149,7 +149,7 @@ Mod Manager отправляет отчёты об ошибках (со свои
 [/spoiler]
 
 [spoiler=Polski]
-[size=5][b]H3VR2: Cursed[/b][/size]
+[size=5][b]Cursed[/b][/size]
 „Przeklęty” mod w duchu CursedDLLs do [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Quest, granie na PC przez [b]Venture[/b]): każdy nabój, magazynek, łódka i dodatek pasuje do wszystkiego, a broń nadal działa tak, jak powinna.
 
 [color=#9a948e]Mod powstał z pomocą AI (Claude) pod kierunkiem autora i został przez autora przetestowany. Nie jest powiązany z twórcami gry. Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry.[/color]
@@ -225,7 +225,7 @@ Kod moda napisał asystent AI [b]Claude[/b] (Anthropic) pod moim kierunkiem. Ja 
 [/spoiler]
 
 [spoiler=Deutsch]
-[size=5][b]H3VR2: Cursed[/b][/size]
+[size=5][b]Cursed[/b][/size]
 Ein „verfluchter“ Mod im Geist von CursedDLLs für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Version, auf dem PC über [b]Venture[/b] gespielt): Jede Patrone, jedes Magazin, jeder Ladestreifen und jedes Anbauteil passt überall, und die Waffen funktionieren trotzdem wie vorgesehen.
 
 [color=#9a948e]Der Mod wurde mit KI (Claude) unter der Leitung des Autors erstellt und vom Autor getestet. Er steht in keiner Verbindung zu den Entwicklern des Spiels. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
@@ -301,7 +301,7 @@ Der Code des Mods wurde vom KI-Assistenten [b]Claude[/b] (Anthropic) unter meine
 [/spoiler]
 
 [spoiler=Español]
-[size=5][b]H3VR2: Cursed[/b][/size]
+[size=5][b]Cursed[/b][/size]
 Un mod "maldito" al estilo de CursedDLLs para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versión de Quest, jugada en PC a través de [b]Venture[/b]): cualquier cartucho, cargador, peine y accesorio encaja en cualquier sitio, y las armas siguen funcionando como deben.
 
 [color=#9a948e]El mod se hizo con IA (Claude) bajo la dirección del autor y lo probó el autor. No está afiliado a los desarrolladores del juego. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
