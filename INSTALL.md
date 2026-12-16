@@ -13,7 +13,7 @@
 
 ## Вариант 1. Mod Manager with Cursed (проще всего)
 
-1. Скачайте `H3VR2-Mod-Manager-cursed-1.1.6.zip` в [Releases](../../releases) → **Assets** (или основной файл на Nexus Mods).
+1. Скачайте `H3VR2-Mod-Manager-cursed-1.1.7.zip` в [Releases](../../releases) → **Assets** (или основной файл на Nexus Mods).
 2. Распакуйте и запустите `H3VR2-Mod-Manager-cursed-Setup.exe`. Windows может написать «неизвестный издатель»: **More info → Run anyway** (Подробнее → Выполнить в любом случае).
    Программа ставится в `%LOCALAPPDATA%\Programs\H3VR2 Mod Manager` (права администратора не нужны) и открывает своё окно.
 3. Закройте Venture и нажмите **Install** (Установить). Mod Manager сам найдёт игру, добавит загрузчик модов в вашу копию и установит Cursed.
