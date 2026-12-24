@@ -2,12 +2,12 @@
 
 [English](README.md) | [Русский](README.ru.md) | **Polski** | [Deutsch](README.de.md) | [Español](README.es.md)
 
-**Aktualna wersja: 1.5.0.** Pobieranie: [Releases](https://github.com/ImmortalSouull/h3vr2-cursed/releases) · Nexus Mods
-(link pojawi się tutaj, gdy strona gry zostanie zatwierdzona). Dwa pliki: **Mod Manager with Cursed** (jeden instalator,
-najprościej) albo **Cursed - mod only (.qmod)** dla graczy, którzy mają już [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager).
+**Aktualna wersja: 1.7.6.** Pobieranie: [Releases](https://github.com/ImmortalSouull/h3vr2-cursed/releases) · Nexus Mods
+(link pojawi się tutaj, gdy strona gry zostanie zatwierdzona). Trzy pliki: **Mod Manager with Cursed** (jeden instalator,
+najprościej) albo **Cursed - mod only** (`.qmod` do Venture, `.zip` do RETUBED) dla graczy, którzy mają już [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager).
 
-„Przeklęty” mod w duchu CursedDLLs do **Hot Dogs, Horseshoes & Hand Grenades 2** (wersja na Quest, granie na PC
-przez **Venture**): każdy nabój, magazynek, łódka i dodatek pasuje do wszystkiego, a broń nadal działa tak, jak
+„Przeklęty” mod w duchu CursedDLLs do **Hot Dogs, Horseshoes & Hand Grenades 2** (na PC
+z Windows, przez **Venture** lub **RETUBED**): każdy nabój, magazynek, łódka i dodatek pasuje do wszystkiego, a broń nadal działa tak, jak
 powinna.
 
 | | |
@@ -25,10 +25,15 @@ powinna.
   wyrzutowe i tak są wyrzucane.
 - „Napełnij tym nabojem” w spawnerze przedmiotów działa z każdym magazynkiem, łódką i bronią.
 
+### Garście nabojów, jak w pierwszej części (nowość)
+- **Różne kalibry w jednej ręce:** naboje dowolnego kalibru zbierają się w jedną garść, w ręce i w kieszeni.
+- **Duże garście:** do 50 nabojów w jednej garści i w jednej kieszeni (0 = jak w grze albo 2–200).
+- **Szybkie ładowanie ręką:** dotknij garścią magazynka, łódki, speedloadera lub otwartego bębenka rewolweru, a od razu wejdzie tyle nabojów, ile się zmieści.
+
 ### Magazynki i łódki
 - Każdy magazynek w każdym gnieździe magazynka. Wchodzi od razu do końca, wchodzi tylko na początek (resztę dopychasz
   ręką) albo w ogóle nie jest wciągany — do wyboru.
-- **Wyjmowanie obcego magazynka:** naciśnij **A/X na ręce, która trzyma broń** — magazynek wyjdzie ci do ręki,
+- **Wyjmowanie obcego magazynka:** naciśnij **A/X na ręce, która trzyma magazynek** — magazynek wyjdzie ci do ręki,
   nawet z broni, której własny zatrzask by go nie puścił.
 - Każda łódka w każdym gnieździe na łódkę.
 
@@ -36,8 +41,9 @@ powinna.
 - Każdy dodatek na każdym mocowaniu: szyny, gwinty, mocowania specjalne.
 - **Dodatki jeden na drugim** (opcjonalnie): kilka celowników w jednym miejscu, dodatki na szynie bez przerw, drugi
   tłumik na tym samym gwincie.
-- **Tłumik na tłumiku** (opcjonalnie): każdy tłumik i urządzenie wylotowe dostaje gwint z przodu. Zbuduj lufę
+- **Tłumik na tłumiku** (opcjonalnie): każdy tłumik dostaje gwint z przodu. Zbuduj lufę
   długą na trzy metry — pocisk wyleci z ostatniego urządzenia.
+  Wszystko, co dokręcisz do końca, wytrzyma każdy strzał, nawet pojedynczy tłumik albo tłumik na mniejszy kaliber.
 - Przedmioty dowolnego rozmiaru mieszczą się w kieszeni; opcjonalnie — w ogóle wszystko.
 
 ### Strzelanie (opcjonalnie)
@@ -55,25 +61,30 @@ powinna.
 
 ### Działa z naszymi innymi modami
 Cursed działa samodzielnie oraz razem z [H3VR2: Hands of a Pro](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro)
-i modem multiplayer [H3MP2](https://github.com/ImmortalSouull/h3mp2) (w trakcie tworzenia). Każdy gracz ma własne
+i modem multiplayer [H3MP2](https://github.com/ImmortalSouull/h3mp2). Każdy gracz ma własne
 ustawienia Cursed.
+
+## Co nowego
+
+- **[1.7.6: co nowego i co naprawiono](docs/releases/v1.7.6.md)** (po angielsku)
+- [Lista zmian wszystkich wersji](docs/CHANGELOG.md) (po angielsku)
 
 ## Wymagania
 
-- Własna, kupiona kopia H3VR2, wersja gry **20261210B**, w **Venture 0.3.0 (Alpha)** na PC z Windows
-  (na innych wersjach gry mod się nie włącza i zapisuje to w logu).
-- **Tylko PC / Venture.** Nie działa na samym Queście.
+- Własna, kupiona kopia H3VR2, wersja gry **20261215C**, w **Venture 0.3.0 lub nowszym**, lub w **RETUBED** na PC
+  z Windows. Każda wersja gry wymaga własnej wersji moda.
+- **Tylko PC.** Nie działa na samym Queście.
 
 Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry. Mod Manager dodaje loader modów do **twojej własnej**
 kopii gry (oryginał zostaje zachowany); nie rusza kodu gry ani zabezpieczeń licencyjnych.
 
 ## Instalacja
 
-**Opcja 1 — Mod Manager with Cursed (najprościej).** Pobierz `H3VR2-Mod-Manager-cursed-1.1.9.zip`, rozpakuj, uruchom
-`Setup.exe` ze środka, zamknij Venture i naciśnij **Install**: loader modów i Cursed trafią do twojej gry. Uruchom H3VR2.
+**Opcja 1 — Mod Manager with Cursed (najprościej).** Pobierz `H3VR2-Mod-Manager-cursed-1.3.0.zip`, rozpakuj, uruchom
+`Setup.exe` ze środka, zamknij grę i naciśnij **„Zainstaluj loader i Cursed”**: loader modów i Cursed trafią do twojej gry. Uruchom H3VR2.
 
-**Opcja 2 — sam mod.** Pobierz `cursed.qmod`. Zainstaluj [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager)
-(instalator bez modów), a potem otwórz w nim `cursed.qmod` (dwuklik albo **Add mod**).
+**Opcja 2 — sam mod.** Pobierz `cursed.qmod` (Venture) albo `ImmortalSouull-Cursed-1.7.6.zip` (RETUBED). Zainstaluj [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager)
+(instalator bez modów), a potem otwórz w nim ten plik (dwuklik albo **Add mod**).
 
 Krok po kroku: [INSTALL_EN.md](INSTALL_EN.md) · [Инструкция (RU)](INSTALL.md)
 
@@ -81,8 +92,9 @@ Krok po kroku: [INSTALL_EN.md](INSTALL_EN.md) · [Инструкция (RU)](INS
 
 - Zapisy z obcymi nabojami lub magazynkami tracą te przedmioty, jeśli wczytasz je bez moda.
 - Łup nadal pojawia się z natywnymi nabojami.
-- „Tłumik na tłumiku” włączony w trakcie gry daje gwint tylko tłumikom, które pojawią się później.
-- Mod jest powiązany z wersją gry 20261210B: po aktualizacji gry potrzebna jest nowa wersja moda (Mod Manager cię o tym poinformuje).
+- Garść większa niż w samej grze, zapisana i wczytana bez moda, może nie wrócić. Przed usunięciem moda podziel duże
+  garście.
+- Mod jest powiązany z wersją gry 20261215C: po aktualizacji gry potrzebna jest nowa wersja moda (Mod Manager cię o tym poinformuje).
 
 ## Jak powstał ten mod (jak użyto AI)
 
@@ -90,7 +102,7 @@ Mod jest pisany z pomocą asystenta AI **Claude** (Anthropic) pod moim kierunkie
 i jak ma się zachowywać broń, podejmuję wszystkie decyzje projektowe i sam testuję mod w goglach, odsyłając logi
 i nagrania po każdej sesji testowej. AI pisze kod, analizuje kod gry, żeby znaleźć, co zmienić, i naprawia
 problemy wykryte w testach. Wersja 1.0.0 wyszła dopiero po pełnym teście w goglach bez żadnych błędów.
-Ustawienia dodane w wersjach 1.1–1.5 były testowane w goglach mniej niż 1.0.0, więc zgłaszaj wszystko, co wygląda
+Ustawienia dodane w wersjach 1.1–1.7 były testowane w goglach mniej niż 1.0.0, więc zgłaszaj wszystko, co wygląda
 dziwnie. Mod nie zawiera grafik, modeli, tekstur ani dźwięków wygenerowanych przez AI; zrzuty ekranu pochodzą z moich
 własnych nagrań z gry. Cursed nie jest powiązany z twórcami gry.
 
